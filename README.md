@@ -11,7 +11,6 @@
 | `DEPLOY.md` | 部署指南：构建/部署流程、验证清单、诊断 env 开关、回滚 |
 | `DESIGN-dspine-on-strata.md` | 设计文档：数学约定、lattice/bridge 契约、迁移方案 |
 | `bench-dspine-vs-dflash2.md` | 基准对比 + 根因排查记录（引擎实现零 bug 的完整证据链） |
-| `STATUS.md` | 任务状态记录 |
 
 ## 关键结论（2026-12-04）
 
